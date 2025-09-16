@@ -15,6 +15,7 @@
 "ui.statusline" = { bg = "statusbg", fg = "#ccdc90" }
 "ui.statusline.inactive" = { fg = '#2e3330', bg = '#88b090' }
 "ui.cursor" = { fg = "#000d18", bg = "#8faf9f", modifiers = ["bold"] }
+"ui.cursor.primary" = { fg = "#000d18", bg = "#8faf9f", modifiers = ["bold"] }
 "ui.text" = { fg = "normal"}
 "operator" = { fg = "#f0efd0" , modifiers = []}
 "variable" = "normal"
@@ -23,6 +24,7 @@
 "constant" = { fg = "constant", modifiers = ["bold"] }
 "type" = { fg = "#dfdfbf", modifiers = ["bold"] }
 "ui.cursor.match" = { fg = "#343434", bg = "#284f28", modifiers = ["bold"] }
+"ui.cursor.primary.match" = { fg = "#343434", bg = "#284f28", modifiers = ["bold"] }
 "string"  = "#cc9393"
 "variable.other.member" = "#efef8f"
 "constant.character.escape" = { fg = "#dca3a3", modifiers = ["bold"]}

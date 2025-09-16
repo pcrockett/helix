@@ -20,6 +20,7 @@
 "ui.background" = { bg = "chaotica" }
 "ui.background.separator" = { fg = "snow" }
 "ui.cursor" = { fg = "black", bg = "earl" }
+"ui.cursor.primary" = { fg = "black", bg = "earl" }
 "ui.cursorline.primary" = { bg = "deepspace" }
 "ui.help" = { bg = "deepspace", fg = "snow" }
 "ui.highlight" = { bg = "space" }

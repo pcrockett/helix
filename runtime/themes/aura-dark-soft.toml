@@ -16,7 +16,9 @@
 "ui.selection.background" = { fg = "purple_selection"}
 
 "ui.cursor" = { fg = "black", bg = "pink" }
+"ui.cursor.primary" = { fg = "black", bg = "pink" }
 "ui.cursor.match" = { fg = "purple", modifiers = ["bold"] }
+"ui.cursor.primary.match" = { fg = "purple", modifiers = ["bold"] }
 
 "ui.text" = { fg = "white"}
 "ui.text.focus" = { fg = "white", bg = "purple_selection_solid"  }

@@ -63,7 +63,9 @@ label = "#abcc8a"
 "ui.selection" = { fg = "white", bg = "gray" } 
 "ui.selection.primary" = { fg = "white", bg = "gray" } 
 "ui.cursor.match" = { fg = "white", bg = "gray" } 
+"ui.cursor.primary.match" = { fg = "white", bg = "gray" }
 "ui.cursor" = { modifiers = ["reversed"] } 
+"ui.cursor.primary" = { modifiers = ["reversed"] }
 "ui.cursorline.primary" = { bg = "#3b3b3f" } 
 
 "ui.debug" = { fg = "#634450" } 

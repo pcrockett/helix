@@ -11,6 +11,7 @@ rainbow = ["keyword_fg", "function_fg", "constant_fg", "string_fg"]
 "ui.text.inactive"            = { fg = "comment_fg" }
 "ui.text.info"                = { fg = "menu_fg", bg = "menu_bg" }
 "ui.cursor"                   = { fg = "cursor_fg", bg = "cursor_bg" }
+"ui.cursor.primary"           = { fg = "cursor_fg", bg = "cursor_bg" }
 "ui.cursorline.primary"       = { bg = "cursorline" }
 "ui.selection"                = { bg = "selection" }
 "ui.linenr"                   = { fg = "line_nr" }

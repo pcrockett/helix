@@ -62,7 +62,9 @@
 
 "ui.selection" = { bg = "bogster-base1" }
 "ui.cursor.match" = { fg = "bogster-base2", bg = "bogster-orange" }
+"ui.cursor.primary.match" = { fg = "bogster-base2", bg = "bogster-orange" }
 "ui.cursor" = { fg = "bogster-gray", modifiers = ["reversed"] }
+"ui.cursor.primary" = { fg = "bogster-gray", modifiers = ["reversed"] }
 
 "ui.menu" = { fg = "bogster-fg1", bg = "bogster-base1" }
 "ui.menu.selected" = { bg = "bogster-base2" }

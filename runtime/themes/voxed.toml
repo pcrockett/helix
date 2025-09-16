@@ -67,9 +67,13 @@ label = "yellow"
 "ui.selection" = { bg = "maize" }
 "ui.selection.primary" = { fg = "white", bg = "bgrey" }
 "ui.cursor.select" = { bg = "white" }
+"ui.cursor.primary.select" = { bg = "white" }
 "ui.cursor.insert" = { bg = "white" }
+"ui.cursor.primary.insert" = { bg = "white" }
 "ui.cursor.match" = { fg = "#212121", bg = "#6C6999" }
+"ui.cursor.primary.match" = { fg = "#212121", bg = "#6C6999" }
 "ui.cursor" = { bg = "bgrey-two", modifiers = ["reversed"] }
+"ui.cursor.primary" = { bg = "bgrey-two", modifiers = ["reversed"] }
 "ui.cursorline.primary" = { bg = "#44414c" }
 
 "ui.highlight" = { bg = "white" }

@@ -7,7 +7,9 @@
 "ui.statusline" = {bg="nord4", fg="nord0"}
 "ui.statusline.inactive" = {bg="nord5", fg="nord0"}
 "ui.cursor.match" = {bg="nord8"}
+"ui.cursor.primary.match" = {bg="nord8"}
 "ui.cursor" = {bg="nord10", fg="nord6"}
+"ui.cursor.primary" = {bg="nord10", fg="nord6"}
 "ui.cursorline.primary" = {bg="nord5"}
 "ui.linenr" = {fg="nord7"}
 "ui.linenr.selected" = {fg="nord0", bg="nord5"}

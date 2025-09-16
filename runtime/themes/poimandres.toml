@@ -47,7 +47,9 @@ string = { fg = "brightMint" }
 "ui.linenr" = "darkerGray.50"
 "ui.linenr.selected" = "offWhite"
 "ui.cursor" = { bg = "gray", fg = "bg" }
+"ui.cursor.primary" = { bg = "gray", fg = "bg" }
 "ui.cursor.match" = { bg = "focus" }
+"ui.cursor.primary.match" = { bg = "focus" }
 "ui.cursorline" = { bg = "#242837" }
 
 "ui.popup" = { bg = "#20232d" }

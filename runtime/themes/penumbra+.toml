@@ -54,7 +54,9 @@ error = "red"
 "ui.background.separator" = "sky"
 
 "ui.cursor" = { modifiers = ["reversed"] }
+"ui.cursor.primary" = { modifiers = ["reversed"] }
 "ui.cursor.match" = { bg = "shade+" }
+"ui.cursor.primary.match" = { bg = "shade+" }
 
 "ui.cursorline.primary" = { bg = "shade-" }
 # "ui.cursorline.secondary" = { bg = "shade+" }

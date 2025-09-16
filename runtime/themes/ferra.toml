@@ -30,9 +30,13 @@
 
 "ui.background" = { bg = "ferra_night" }
 "ui.cursor" = { fg = "ferra_night", bg = "ferra_blush" }
+"ui.cursor.primary" = { fg = "ferra_night", bg = "ferra_blush" }
 "ui.cursor.match" = { fg = "ferra_night", bg = "ferra_bark" }
+"ui.cursor.primary.match" = { fg = "ferra_night", bg = "ferra_bark" }
 "ui.cursor.select" = { fg = "ferra_night", bg = "ferra_rose" }
+"ui.cursor.primary.select" = { fg = "ferra_night", bg = "ferra_rose" }
 "ui.cursor.insert" = { fg = "ferra_night", bg = "ferra_coral" }
+"ui.cursor.primary.insert" = { fg = "ferra_night", bg = "ferra_coral" }
 "ui.linenr" = { fg = "ferra_bark" }
 "ui.linenr.selected" = { fg = "ferra_blush" }
 "ui.cursorline" = { fg = "ferra_blush", bg = "ferra_ash" }

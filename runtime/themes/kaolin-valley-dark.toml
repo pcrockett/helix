@@ -35,6 +35,7 @@ inherits = "kaolin-dark"
 "ui.statusline.select" = { fg = "constant", bg = "bg1", modifiers = ["bold"] }
 "ui.text.focus" = { fg = "selection0", bg = "bg1" }
 "ui.cursor.match" = { fg = "bg0", bg = "selection0" }
+"ui.cursor.primary.match" = { fg = "bg0", bg = "selection0" }
 "ui.menu" = { fg = "fg1", bg = "bg1" }
 "ui.menu.selected" = { fg = "selection0", bg = "bg1", modifiers = ["bold"] }
 "ui.virtual.wrap" = "gray1"

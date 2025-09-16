@@ -30,9 +30,13 @@
 
 "ui.background" = { bg = "berry" }
 "ui.cursor" =  { fg = "berry", bg = "lilac" }
+"ui.cursor.primary" = { fg = "berry", bg = "lilac" }
 "ui.cursor.match" = { fg = "berry", bg = "berry_desaturated" }
+"ui.cursor.primary.match" = { fg = "berry", bg = "berry_desaturated" }
 "ui.cursor.select" = { fg = "berry", bg = "violet" }
+"ui.cursor.primary.select" = { fg = "berry", bg = "violet" }
 "ui.cursor.insert" = { fg = "berry", bg = "mint" }
+"ui.cursor.primary.insert" = { fg = "berry", bg = "mint" }
 "ui.linenr" = { fg = "berry_desaturated" }
 "ui.linenr.selected" = { fg = "lilac" }
 "ui.cursorline" = { fg = "lilac", bg = "berry_dim" }

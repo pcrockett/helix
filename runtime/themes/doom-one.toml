@@ -5,6 +5,7 @@
 "ui.text" = "fg"
 "ui.text.focus" = { bg = "bg_highlight", fg = "cyan" }
 "ui.cursor" = { bg = "cyan", fg = "bg" }
+"ui.cursor.primary" = { bg = "cyan", fg = "bg" }
 "ui.linenr" = "grey"
 "ui.linenr.selected" = "yellow"
 "ui.statusline" = { fg = "blue" }

@@ -5,6 +5,7 @@
 "ui.text" = "fg"
 "ui.text.focus" = { fg = "bg", bg = "fg" } # file picker selection
 "ui.cursor" = { bg = "blue", fg = "bg" }
+"ui.cursor.primary" = { bg = "blue", fg = "bg" }
 "ui.linenr" = "grey"
 "ui.statusline" = { fg = "fg" }
 "ui.selection" = "green"

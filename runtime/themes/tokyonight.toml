@@ -71,7 +71,9 @@ hint = { fg = "hint" }
 
 "ui.background" = { bg = "bg", fg = "fg" }
 "ui.cursor" = { modifiers = ["reversed"] }
+"ui.cursor.primary" = { modifiers = ["reversed"] }
 "ui.cursor.match" = { fg = "orange", modifiers = ["bold"] }
+"ui.cursor.primary.match" = { fg = "orange", modifiers = ["bold"] }
 "ui.cursorline.primary" = { bg = "bg-menu" }
 "ui.help" = { bg = "bg-menu", fg = "fg" }
 "ui.linenr" = { fg = "fg-gutter" }

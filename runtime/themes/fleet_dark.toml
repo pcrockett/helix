@@ -73,7 +73,9 @@
 "ui.statusline.select" = { fg = "Gray 20", bg = "Yellow 60" }
 
 "ui.cursor" = { modifiers = ["reversed"] } # .insert / .select / .match / .primary
+"ui.cursor.primary" = { modifiers = ["reversed"] } # .insert / .select / .match / .primary
 "ui.cursor.match" = { bg = "Blue 30" } # .insert / .select / .match / .primary
+"ui.cursor.primary.match" = { bg = "Blue 30" } # .insert / .select / .match / .primary
 "ui.selection" = { bg = "Gray 50" } # .primary
 "ui.selection.primary" = { bg = "Blue 40" }
 

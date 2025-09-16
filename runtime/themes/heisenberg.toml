@@ -34,7 +34,9 @@
 # Interface
 "ui.background" = { bg = "background" }
 "ui.cursor" = { bg = "crystal_blue", fg = "background" }
+"ui.cursor.primary" = { bg = "crystal_blue", fg = "background" }
 "ui.cursor.match" = { fg = "hazmat_yellow" }
+"ui.cursor.primary.match" = { fg = "hazmat_yellow" }
 "ui.linenr" = { fg = "crystal_blue" }
 "ui.linenr.selected" = { fg = "barium_green" }
 "ui.statusline" = { fg = "crystal_blue", bg = "black" }

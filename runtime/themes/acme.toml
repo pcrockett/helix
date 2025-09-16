@@ -11,7 +11,9 @@
 "ui.virtual" = "indent"
 "ui.virtual.ruler" = { bg = "acme_bar_bg" }
 "ui.cursor.match" = {bg="acme_bar_bg"}
+"ui.cursor.primary.match" = {bg="acme_bar_bg"}
 "ui.cursor" = {bg="cursor", fg="white"}
+"ui.cursor.primary" = {bg="cursor", fg="white"}
 "ui.debug" = {fg="orange"}
 "ui.highlight.frameline" = {bg="#da8581"}
 "string" = "red"

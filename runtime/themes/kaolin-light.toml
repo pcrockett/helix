@@ -27,6 +27,7 @@ inherits = "kaolin-dark"
 "ui.text" = { fg = "fg0" }
 "ui.text.focus" = { fg = "green1", modifiers = ["bold"] }
 "ui.cursor.match" = { fg = "fg1", bg = "gray0" }
+"ui.cursor.primary.match" = { fg = "fg1", bg = "gray0" }
 "ui.menu.selected" = { fg = "green1", bg = "bg2", modifiers = ["bold"] }
 "ui.virtual.wrap" = "fg1"
 "ui.virtual.indent-guide" = "fg1"

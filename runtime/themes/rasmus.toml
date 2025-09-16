@@ -92,9 +92,13 @@
 "ui.selection.primary" = { bg = "gray03" }
 
 "ui.cursor" = { bg = "gray04" }
+"ui.cursor.primary" = { bg = "gray04" }
 "ui.cursor.insert" = { bg = "white" }
+"ui.cursor.primary.insert" = { bg = "white" }
 "ui.cursor.match" = { fg = "bright_yellow" }
+"ui.cursor.primary.match" = { fg = "bright_yellow" }
 "ui.cursor.select" = { bg = "gray03" }
+"ui.cursor.primary.select" = { bg = "gray03" }
 "ui.cursorline.primary" = { bg = "gray01" }
 
 "ui.highlight" = { bg = "gray03" }

@@ -69,7 +69,11 @@ label = "scale.red.5"
 "ui.cursor.match" = { fg = "attention.fg", modifiers = [
     "bold",
 ], underline = { style = "line" } }
+"ui.cursor.primary.match" = { fg = "attention.fg", modifiers = [
+    "bold",
+], underline = { style = "line" } }
 "ui.cursor" = { modifiers = ["reversed"] }
+"ui.cursor.primary" = { modifiers = ["reversed"] }
 "ui.cursorline.primary" = { bg = "canvas.subtle" }
 
 "ui.menu" = { fg = "fg.default", bg = "scale.gray.0" }

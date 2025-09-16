@@ -85,7 +85,9 @@
 "ui.selection.primary" = { bg = "gray03" }
 
 "ui.cursor" = {fg="bg", bg = "cursor" }
+"ui.cursor.primary" = {fg="bg", bg = "cursor" }
 "ui.cursor.match" = { fg = "yellow", modifiers = ["bold", "underlined"] }
+"ui.cursor.primary.match" = { fg = "yellow", modifiers = ["bold", "underlined"] }
 "ui.cursorline.primary" = { bg = "gray01" }
 
 "ui.highlight" = { bg = "gray02" }

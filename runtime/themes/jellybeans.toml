@@ -69,8 +69,11 @@
 # ui specific
 "ui.background" = { bg = "background" }                                            # .separator
 "ui.cursor" = { bg = "background", modifiers = ["reversed"] }
+"ui.cursor.primary" = { bg = "background", modifiers = ["reversed"] }
 "ui.cursor.insert" = { bg = "light_yellow", fg = "background" }
+"ui.cursor.primary.insert" = { bg = "light_yellow", fg = "background" }
 "ui.cursor.match" = { fg = "background", bg = "dark_orange" }
+"ui.cursor.primary.match" = { fg = "background", bg = "dark_orange" }
 "ui.cursorline" = { bg = "darker" }
 "ui.linenr" = "dark_gray"
 "ui.linenr.selected" = { fg = "light_yellow", bg = "darker" }

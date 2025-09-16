@@ -6,6 +6,7 @@ inherits = "seoul256-light"
 
 "ui.background" = { bg = "white" }
 "ui.cursor.match" = { bg = "gray13", modifiers = ["underlined"] }
+"ui.cursor.primary.match" = { bg = "gray13", modifiers = ["underlined"] }
 "ui.gutter" = { bg = "gray13" }
 "ui.cursorline.primary" = { bg = "gray10" }
 "ui.gutter.selected" = { bg = "gray10" }
